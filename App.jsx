@@ -107,7 +107,10 @@ export default function App() {
         >
           Open GitHub portfolio <span aria-hidden="true">↗</span>
         </a>
-        <a className="corner-link" href="#assignments">
+        <a
+          className="corner-link"
+          href="https://aadi-eee.github.io/webprogramming/w14.html"
+        >
           Back to all assignments <span aria-hidden="true">↓</span>
         </a>
       </nav>
